@@ -1,0 +1,8 @@
+customtkinter>=5.2.0
+# pygame-ce is used instead of pygame for Python 3.13+ compatibility
+# (pygame-ce is the official community fork with pre-built wheels for new Python)
+pygame-ce>=2.5.0
+matplotlib>=3.8.0
+Pillow>=10.0.0
+plyer>=2.1.0
+pytest>=8.0.0
